@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="47175f11129b4fbda3a858684b5c4602" Name="Diagram1" ZoomLevel="94">
+        <EntityTypeShape EntityType="SchoolSystemModel.Classroom" Width="1.5" PointX="10.25" PointY="7.75" />
+        <EntityTypeShape EntityType="SchoolSystemModel.Grade" Width="1.5" PointX="5.25" PointY="3.5" />
+        <EntityTypeShape EntityType="SchoolSystemModel.Municipalitie" Width="1.5" PointX="5.75" PointY="7.875" />
+        <EntityTypeShape EntityType="SchoolSystemModel.Nationalitie" Width="1.5" PointX="0.75" PointY="4" />
+        <EntityTypeShape EntityType="SchoolSystemModel.Region" Width="1.5" PointX="5.75" PointY="10.875" />
+        <EntityTypeShape EntityType="SchoolSystemModel.School" Width="1.5" PointX="8" PointY="7.125" />
+        <EntityTypeShape EntityType="SchoolSystemModel.Student" Width="1.5" PointX="3" PointY="2.5" />
+        <EntityTypeShape EntityType="SchoolSystemModel.StudentSubject" Width="1.5" PointX="5.375" PointY="0.625" />
+        <EntityTypeShape EntityType="SchoolSystemModel.Subject" Width="1.5" PointX="3" PointY="8.5" />
+        <EntityTypeShape EntityType="SchoolSystemModel.sysdiagram" Width="1.5" PointX="7.75" PointY="1.875" />
+        <EntityTypeShape EntityType="SchoolSystemModel.User" Width="1.5" PointX="9.75" PointY="1.875" />
+        <AssociationConnector Association="SchoolSystemModel.FK__Classroom__Schoo__44FF419A" />
+        <AssociationConnector Association="SchoolSystemModel.FK__Grades__StudentI__49C3F6B7" />
+        <AssociationConnector Association="SchoolSystemModel.FK__Grades__SubjectI__4AB81AF0" />
+        <AssociationConnector Association="SchoolSystemModel.FK__Schools__Municip__3A81B327" />
+        <AssociationConnector Association="SchoolSystemModel.FK__Students__Nation__403A8C7D" />
+        <AssociationConnector Association="SchoolSystemModel.FK__Schools__RegionI__3B75D760" />
+        <AssociationConnector Association="SchoolSystemModel.FK__StudentSu__Stude__4E88ABD4" />
+        <AssociationConnector Association="SchoolSystemModel.FK__StudentSu__Subje__4F7CD00D" />
+        <EntityTypeShape EntityType="SchoolSystemModel.Class" Width="1.5" PointX="0.75" PointY="1.125" />
+        <AssociationConnector Association="SchoolSystemModel.FK_Student_Class" />
+        <AssociationConnector Association="SchoolSystemModel.FK_StudentSubject_Class" />
+        <AssociationConnector Association="SchoolSystemModel.FK_Grade_Class" />
+        <EntityTypeShape EntityType="SchoolSystemModel.GradeView" Width="1.5" PointX="10.375" PointY="10.75" />
+        <EntityTypeShape EntityType="SchoolSystemModel.GradeReportView2" Width="1.5" PointX="12.375" PointY="0.75" />
+        <EntityTypeShape EntityType="SchoolSystemModel.GradeReportView3" Width="1.5" PointX="0.75" PointY="11.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
